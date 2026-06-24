@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Color Change</title>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Click a Button to Change Background Color</h1>
+
+        <div class="buttons">
+
+            <button id="yellow-btn" onclick="coloryellow()">
+                yellow
+            </button>
+            <button id="blue-btn" onclick="colorblue()">
+                blue
+            </button>
+            <button id="green-btn" onclick="colorgreen()">
+                Green
+            </button>
+            <button id="purple-btn" onclick="colorpurple()">
+                Purple
+            </button>
+        </div>
+        <button id="reset-btn" onclick="resetColor()">
+            Reset
+        </button>
+    </div>
+    
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.5s;
+}
+
+.container{
+    text-align: center;
+}
+
+h1{
+    margin-bottom: 25px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+
+.buttons{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+button{
+    padding: 12px 25px;
+    border: 3px solid rgb(0, 0, 0);
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+button:hover{
+    transform:scale(1.09);
+}
+
+#yellow-btn{
+    background-color: rgb(205, 212, 71);
+}
+
+#blue-btn{
+    background-color: rgb(19, 49, 91);
+}
+#green-btn{
+    background-color: rgb(38, 86, 16);
+}
+#purple-btn{
+    background-color: rgb(90, 0, 84);
+}
+#reset-btn{
+    background-color: rgb(255, 255, 255);
+    margin-top: 40px;
+    color: black;
+    transition: background-color 0.5s;
+
+}
+    </style>
+
+    <script src="style.js"></script>
+
+</body>
+</html>
